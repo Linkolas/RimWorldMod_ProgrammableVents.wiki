@@ -26,7 +26,7 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 
 ### Warning
 
-Please take into account that you should not use only programmable vents as doing so will prioritize heating/cooling the close rooms to the heaters/coolers. If a room is far from the heated/cooled rooms, it may never get heated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
+Please take into account that you should not use only programmable vents as doing so will prioritize regulating the close rooms to the heaters/coolers. If a room is far from the heated/cooled rooms, it may never get regulated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
 To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.  
 
 ### Advice
