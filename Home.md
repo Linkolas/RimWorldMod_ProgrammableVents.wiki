@@ -36,4 +36,4 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 - If your environment is really hot or really cold, you should use the ambient temperature to cool/heat your rooms with programmable vents using the same logic than explained in the "Basics". Doing so, the temperature should be kept at good levels and you will save energy.
 
 - With programmable vents, you will be able to make better use of devices generating heat. If the environment is cold, you should build rooms around them and use programmable vents to regulate.  
-  - You should be able to create a cooler AND a heater room using Coolers by following this logic, saving energy on Heaters.
+  - You should be able to create a cooler AND a heater room using only Coolers by following this logic, saving energy on Heaters. Try setting the Coolers target to -100°C if using this method to replace a heater.
