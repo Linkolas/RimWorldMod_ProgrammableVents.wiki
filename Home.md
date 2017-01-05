@@ -26,5 +26,12 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 
 ### Warning
 
-Please take into account that you should not use only programmable vents as doing so will prioritize heating/cooling the close rooms to the heaters/coolers. If a room is far from the heated room, it may never get heated as the ones in-between may loose temperature too fast to reach target temperature.  
-To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.
+Please take into account that you should not use only programmable vents as doing so will prioritize heating/cooling the close rooms to the heaters/coolers. If a room is far from the heated/cooled rooms, it may never get heated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
+To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.  
+
+### Advice
+
+If your environment is really hot or really cold, you should use the ambient temperature to cool/heat your rooms with programmable vents using the same logic than explained in the "Basics". Doing so, the temperature should be kept at good levels and you will save energy.
+
+With programmable vents, you will be able to make better use of devices generating heat. If the environment is cold, you should build rooms around them and use programmable vents to regulate.  
+You should be able to create a cooler AND a heater room using Coolers by following this logic, saving energy on Heaters.
