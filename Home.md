@@ -19,8 +19,9 @@ To better use the mod, you will have to choose 2 temperatures for the rooms you 
 - the ![#f03c15](http://placehold.it/15/f03c15/000000?text=+) maximum temperature, ex: 24°C
 
 The ![#1589F0](http://placehold.it/15/1589F0/000000?text=+) minimum temperature should be set to link the HEATED rooms to the living rooms.  
-The ![#f03c15](http://placehold.it/15/f03c15/000000?text=+) maximum temperature should be set to link the COOLED rooms to the living rooms.
+The ![#f03c15](http://placehold.it/15/f03c15/000000?text=+) maximum temperature should be set to link the COOLED rooms to the living rooms.  
+The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?text=+) minimum temperature.
 
 
-The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?text=+) minimum temperature, but take into account that you should not use only programmable vents as doing so will prioritize heating/cooling the close rooms to the heaters/coolers. If a room is far from the heated room, it may never get heated as the ones in-between may loose temperature too fast to reach target temperature.  
+Please take into account that you should not use only programmable vents as doing so will prioritize heating/cooling the close rooms to the heaters/coolers. If a room is far from the heated room, it may never get heated as the ones in-between may loose temperature too fast to reach target temperature.  
 To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.
