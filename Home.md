@@ -29,6 +29,8 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 Please take into account that you should not use only programmable vents as doing so will prioritize regulating the close rooms to the heaters/coolers. If a room is far from the heated/cooled rooms, it may never get regulated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
 To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.  
 
+Don't forget that the vents are meant to equalize temperature. If the weather is really hot, make sure your freezers are kept cold enougth, especially if you are storing something inside.
+
 ### Advice
 
 If your environment is really hot or really cold, you should use the ambient temperature to cool/heat your rooms with programmable vents using the same logic than explained in the "Basics". Doing so, the temperature should be kept at good levels and you will save energy.
