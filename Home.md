@@ -26,7 +26,7 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 
 ### Warning
 
-- Please take into account that you should not use only programmable vents as doing so will prioritize regulating the close rooms to the heaters/coolers. If a room is far from the heated/cooled rooms, it may never get regulated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
+- With a big enough colony, if a room is far from the heated/cooled rooms, it may never get regulated as the ones in-between may loose/gain temperature too fast to reach target temperature.  
   - To solve this, you should build several heated rooms (or cooled rooms if the environment is hot) or build a really efficient one in the middle of your buildings.  
 
 - Don't forget that the vents are meant to equalize temperature. If the weather is really hot, make sure your freezers are kept cold enough, especially if you are storing something inside.
@@ -35,5 +35,5 @@ The other rooms should use the ![#1589F0](http://placehold.it/15/1589F0/000000?t
 
 - If your environment is really hot or really cold, you should use the ambient temperature to cool/heat your rooms with programmable vents using the same logic than explained in the "Basics". Doing so, the temperature should be kept at good levels and you will save energy.
 
-- With programmable vents, you will be able to make better use of devices generating heat. If the environment is cold, you should build rooms around them and use programmable vents to regulate.  
-  - You should be able to create a cooler AND a heater room using only Coolers by following this logic, saving energy on Heaters. Try setting the Coolers target to -100°C if using this method to replace a heater.
+- With programmable vents, you will be able to make better use of devices generating heat. If the environment is cold, you should build rooms around the heated room and use programmable vents to regulate between the heated room and the environment.
+  - You should be able to create a cooler AND a heater room using only Coolers by following this logic, saving energy on Heaters. Try setting the Coolers target to -100°C if using this method to replace a heater as it will force them to stay on.
